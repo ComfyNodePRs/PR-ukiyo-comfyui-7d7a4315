@@ -1,0 +1,14 @@
+[project]
+name = "ukiyo-gpu"
+description = "Rent a Ukiyo GPU from inside ComfyUI and run workflows on it."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/ukiyocompute/ukiyo-comfyui"
+
+[tool.comfy]
+PublisherId = "ukiyo"
+DisplayName = "Ukiyo GPU"
+Icon = ""

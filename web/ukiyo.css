@@ -1,0 +1,39 @@
+/* Ukiyo panel. Colours come from ComfyUI's theme variables so light and dark both work. */
+.ukiyo-panel { padding: 12px; color: var(--fg-color); font-size: 13px; line-height: 1.45; overflow-y: auto; height: 100%; box-sizing: border-box; }
+.ukiyo-panel h3 { margin: 0 0 10px; font-size: 15px; }
+.ukiyo-panel h4 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--descrip-text); }
+.ukiyo-panel section { padding: 12px 0; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 8px; }
+.ukiyo-panel p { margin: 0; }
+.ukiyo-panel a { color: inherit; text-decoration: underline; }
+.ukiyo-note, .ukiyo-dim { color: var(--descrip-text); }
+.ukiyo-note { font-size: 12px; }
+.ukiyo-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ukiyo-inline { display: flex; gap: 8px; }
+.ukiyo-inline input { flex: 1; min-width: 0; }
+.ukiyo-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ukiyo-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--descrip-text); }
+.ukiyo-check { display: flex; gap: 8px; align-items: flex-start; }
+.ukiyo-panel input[type="text"], .ukiyo-panel select {
+  background: var(--comfy-input-bg); color: var(--input-text); border: 1px solid var(--border-color);
+  border-radius: 6px; padding: 6px 8px; font: inherit; width: 100%; box-sizing: border-box;
+}
+.ukiyo-panel button {
+  background: var(--comfy-input-bg); color: var(--input-text); border: 1px solid var(--border-color);
+  border-radius: 6px; padding: 7px 10px; font: inherit; cursor: pointer;
+}
+.ukiyo-panel button:disabled { opacity: 0.5; cursor: default; }
+.ukiyo-panel button.ukiyo-primary { background: var(--p-primary-color, #2b7fff); color: var(--p-primary-contrast-color, #fff); border-color: transparent; }
+.ukiyo-panel button.ukiyo-danger { border-color: var(--error-text, #d33); color: var(--error-text, #d33); }
+.ukiyo-panel button.ukiyo-small { padding: 2px 8px; font-size: 12px; }
+.ukiyo-panel :focus-visible { outline: 2px solid var(--p-primary-color, #2b7fff); outline-offset: 1px; }
+.ukiyo-error, .ukiyo-warn, .ukiyo-problems, .ukiyo-banner { border: 1px solid var(--error-text, #d33); border-radius: 6px; padding: 8px; }
+.ukiyo-error { color: var(--error-text, #d33); margin-bottom: 8px !important; }
+.ukiyo-warn, .ukiyo-banner { border-color: var(--border-color); background: var(--comfy-input-bg); }
+.ukiyo-banner { display: flex; flex-direction: column; gap: 8px; }
+.ukiyo-problems ul { margin: 6px 0 0; padding-left: 18px; }
+.ukiyo-summary { background: var(--comfy-input-bg); border-radius: 6px; padding: 8px; }
+.ukiyo-run { border: 1px solid var(--border-color); border-radius: 6px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.ukiyo-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px; }
+.ukiyo-results img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; display: block; }
+.ukiyo-results video { grid-column: 1 / -1; width: 100%; border-radius: 4px; }
+.ukiyo-file { grid-column: 1 / -1; word-break: break-all; }
