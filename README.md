@@ -2,7 +2,7 @@
 
 Rent a Ukiyo GPU from inside ComfyUI and run the open workflow on it. Results are saved to your normal ComfyUI output folder.
 
-Release candidate 0.1.0-rc3. Tested on macOS with ComfyUI 0.48.0. Not yet published.
+Version 0.1.0. Tested on macOS with ComfyUI 0.48.0. Guide: https://docs.u-kiyo.ai/guides/comfyui
 
 ## What it does
 
@@ -21,15 +21,21 @@ The normal **Run** button is unchanged. It still runs on your own computer and n
 
 ## Install
 
-1. Copy this folder into `ComfyUI/custom_nodes/`.
+From ComfyUI Manager: open **Custom Nodes Manager**, search **Ukiyo GPU**, press **Install** and restart ComfyUI.
+
+By hand:
+
+1. Copy this folder into `ComfyUI/custom_nodes/` (or `git clone https://github.com/ukiyocompute/ukiyo-comfyui` there).
 2. Restart ComfyUI.
-3. Open the "Ukiyo GPU" tab in the sidebar.
+
+Then open the "Ukiyo GPU" tab in the sidebar.
 
 Nothing is installed into your Python environment. The extension uses only what ComfyUI already ships with, plus the `ssh` program that comes with macOS.
 
 ## Billing
 
 - You are billed for the time the GPU is active, at the hourly price shown in the panel, until the session ends. That includes setup (about 80 seconds in testing), model downloads, model uploads from your computer and custom node installation.
+- Data moved to and from the GPU (model downloads, model uploads and results) is charged by volume on top of the hourly price, so a session with large downloads costs more than its time alone. These charges count toward the cap.
 - You set a cap in dollars before each session starts. Ukiyo enforces the cap on its own servers and ends the session before the cap is passed, even if your computer is off or ComfyUI has crashed. You are never charged more than the cap. The panel shows the longest the cap can last; the session may end sooner because Ukiyo keeps a safety reserve.
 - The session also stops when you press **Stop session**, when it has been idle for the number of minutes you chose (10 by default), and when ComfyUI shuts down normally.
 - The panel shows "Final charge" only after Ukiyo has confirmed the amount, which can take several minutes after the session ends.
