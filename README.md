@@ -2,7 +2,7 @@
 
 Rent a Ukiyo GPU from inside ComfyUI and run the open workflow on it. Results are saved to your normal ComfyUI output folder.
 
-Version 0.1.0. Tested on macOS with ComfyUI 0.48.0. Guide: https://docs.u-kiyo.ai/guides/comfyui
+Version 0.1.1. Tested on macOS with ComfyUI 0.48.0. Guide: https://docs.u-kiyo.ai/guides/comfyui
 
 ## What it does
 
